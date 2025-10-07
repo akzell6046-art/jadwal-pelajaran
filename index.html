@@ -142,9 +142,10 @@
     <div id="login-page" class="flex flex-col items-center justify-center min-h-screen p-4">
         <div class="bg-white p-8 rounded-xl shadow-lg text-center max-w-sm w-full border border-gray-300">
             <h1 class="text-3xl font-bold mb-4 text-amber-800 font-['Shadows_Into_Light']">Selamat Datang</h1>
+            <p class="mb-6 text-gray-500">Masuk. Gunakan 'ale' atau 'siswa' dengan password '12345'.</p>
             <form id="login-form">
-                <input type="text" id="username-input" class="input-field mb-4" placeholder="Nama Pengguna" required>
-                <input type="password" id="password-input" class="input-field mb-4" placeholder="Kata Sandi" required>
+                <input type="text" id="username-input" class="input-field mb-4" placeholder="Nama Pengguna (ale/siswa)" required>
+                <input type="password" id="password-input" class="input-field mb-4" placeholder="Kata Sandi (12345)" required>
                 <div id="login-error" class="text-red-500 text-sm mb-4 hidden">Nama pengguna atau kata sandi salah.</div>
                 <button type="submit" id="login-btn" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-2 px-4 rounded-full transition-colors">
                     Masuk
@@ -299,7 +300,7 @@
 
         // KREDENSIAL LOGIN:
         const HARDCODED_CREDENTIALS = {
-            'guru': 'editor', // Admin/Editor
+            'ale': 'editor', // Admin/Editor
             'siswa': 'student' // Siswa (Hanya lihat)
         };
         const HARDCODED_PASSWORD = '12345';
@@ -916,5 +917,3 @@
     </script>
 </body>
 </html>
-
-
